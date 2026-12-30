@@ -1,0 +1,2 @@
+{ "required": true, "package": "de.mysticaltraits.mixin", "compatibilityLevel": "JAVA_21",
+  "mixins": ["CropDropsMixin"], "injectors": { "defaultRequire": 1 } }
