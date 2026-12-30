@@ -1,0 +1,2 @@
+{ "required": false, "package": "de.mysticaltraits.mixin", "compatibilityLevel": "JAVA_21",
+  "mixins": ["PotHarvestMixin", "PotUseMixin", "PotGrowthMixin"], "injectors": { "defaultRequire": 1 } }
