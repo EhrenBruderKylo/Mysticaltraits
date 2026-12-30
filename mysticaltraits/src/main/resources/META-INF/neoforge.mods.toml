@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="mysticaltraits"
+version="0.2.0"
+displayName="Mystical Traits"
+[[mixins]]
+config="mysticaltraits.mixins.json"
+[[mixins]]
+config="mysticaltraits.pots.mixins.json"
+[[dependencies.mysticaltraits]]
+modId="mysticalagriculture"
+type="required"
+versionRange="[8,)"
+ordering="AFTER"
+side="BOTH"
